@@ -2,7 +2,7 @@
 
 An India-focused sustainable living assistant powered by **IBM Granite** via **watsonx.ai**. Chat about eco habits, explore a household impact dashboard, look up local recycling guides, and build a family sustainability profile.
 
-## This is an updated version of this repo: https://github.com/OpelSpeedster/EcoAgent.git
+## This is an updated version of this repo: (https://github.com/OpelSpeedster/EcoAgent.git) 
 
 **Classification:** Agentic AI Application with Prompt Engineering
 
